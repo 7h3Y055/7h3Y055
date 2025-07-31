@@ -12,17 +12,14 @@
 
 <h3 align="center">A software engineering student</h3>
 
-- 💬 Ask me about **low-level programming, networking, system administration, backend (Fastify, Django)**
+- 💬 Ask me about **low-level programming, networking, system administration, Web**
 
 - 📫 How to reach me **youssefbouchmama@hotmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/youssef-bouchmama-281119212" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="youssef-bouchmama-281119212" height="30" width="40" /></a>
-  <br>
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="7h3_" height="30" width="40" />: 7h3_
-  <br>
-<a href="https://7h3.me/">7h3.me</a>
+<a href="https://7h3.me/" style="padding-left: 30px; font-size: 25px" >7h3.me</a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
@@ -35,7 +32,10 @@
     <img src="https://skillicons.dev/icons?i=c" title="C" style="width: 50px;">
     <img src="https://skillicons.dev/icons?i=cpp" title="C++" style="width: 50px;">
     <img src="https://skillicons.dev/icons?i=js" title="JavaScript" style="width: 50px;">
+    <img src="https://skillicons.dev/icons?i=ts" title="TypeScript" style="width: 50px;">
     <img src="https://skillicons.dev/icons?i=css" title="CSS" style="width: 50px;"> <br>
+    <img src="https://skillicons.dev/icons?i=tailwind" title="Tailwind" style="width: 50px;">
+    <img src="https://skillicons.dev/icons?i=react" title="React" style="width: 50px;">
     <img src="https://skillicons.dev/icons?i=html" title="HTML" style="width: 50px;">
     <img src="https://skillicons.dev/icons?i=mysql" title="MySQL" style="width: 50px;">
     <!-- <br> -->
